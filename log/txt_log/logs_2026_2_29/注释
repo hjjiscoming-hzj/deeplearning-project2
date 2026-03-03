@@ -1,0 +1,2 @@
+数据集同时预测metal1~metal5的Area和Peak，刨去metal6，因为其相关性不大
+尝试分开预测Area和Peak
