@@ -80,10 +80,10 @@ def run_main():
     filepath = r"D:\DeepLearning\Datasets\Merak\HS_unit_dataset_1216.csv"
 
     # 可选项: "M_CMTSCN_Final", "MCBSCN", "MTSCN"
-    MODEL_CHOICE = "M_CMTSCN_Scales"
+    MODEL_CHOICE = "MTSCN"
 
     # 设置log路径名
-    log_path = ('logs_2026_3_3/{0}_1~5AreaPeak'.format(MODEL_CHOICE))
+    log_path = ('logs_2026_3_10/{0}_1~5AreaPeak'.format(MODEL_CHOICE))
     logger = create_logger('log/txt_log/' + log_path)
 
     # 模型保存路径设置
